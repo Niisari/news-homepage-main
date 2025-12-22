@@ -343,16 +343,15 @@ img {
     .articles__container {
         flex-direction: row;
         margin-top: 3rem;
-
-        width: 100%;
     }
 
     .retro__row {
         width: 100%;
+        margin: 0;
     }
 
-    .content__retro--article + .content__retro--article {
-        margin-right: 1.5rem;
+    .retro__row--margin {
+        margin-right: 2rem;
     }
 
     .article__h3 {
