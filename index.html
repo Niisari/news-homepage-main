@@ -12,14 +12,14 @@
 </head>
 <body>
 
-  <div class="main__container">
+  <main class="main__container">
 
     <header class="header__container">
 
       <div class="logo__wrapper">
         <img src="./assets/images/logo.svg" alt="logo">
       </div>
-      
+
       <button class="mobile__menu--btn" type="button">
         <img src="./assets/images/icon-menu.svg" alt="menu-icon">
       </button>
@@ -42,25 +42,31 @@
 
     <div class="hero__content">
 
-      <picture class="hero__main--img">
-        <source media="(min-width: 769px)" srcset="./assets/images/image-web-3-desktop.jpg">
-        <img src="./assets/images/image-web-3-mobile.jpg" alt="image-web-3">
-      </picture>
+      <section class="hero__main--section">
 
-      <div class="hero__main--wrapper">
-        <h1 class="hero__main--title">The Bright Future of Web 3.0?</h1>
-        <p class="hero__main--text">
-        We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of the people. 
-        But is it really fulfilling its promise?
-        </p>
-      </div>
+        <picture class="hero__main--img">
+          <source media="(min-width: 769px)" srcset="./assets/images/image-web-3-desktop.jpg">
+          <img src="./assets/images/image-web-3-mobile.jpg" alt="image-web-3">
+        </picture>
 
-      <div class="hero__btn--wrapper">
-        <button class="hero__main--btn" type="button">Read more</button>
-      </div>
-    <div>
+          <div class="hero__row--one">
+            <h1 class="hero__main--title">The Bright Future of Web 3.0?</h1>
+            
+            <div class="hero__row--two">
+              <p class="hero__main--text">
+              We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of the people. 
+              But is it really fulfilling its promise?
+              </p>
 
-    <div class="hero__sidebar">
+              <div class="hero__btn--wrapper">
+                <button class="hero__main--btn" type="button">Read more</button>
+              </div>
+            </div>
+          </div>
+
+      </section>
+
+    <section class="hero__sidebar">
       <h2 class="sidebar__title">New</h2>
 
       <h3 class="sidebar__h3">Hydrogen VS Electric Cars</h3>
@@ -71,11 +77,11 @@
       <hr class="separator">
       <h3 class="sidebar__h3">Is VC Funding Drying Up?</h3>
       <p class="sidebar__text">Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+    </section>
+
     </div>
 
-  </div>
-
-  <div class="articles__container">
+  <section class="articles__container">
       
     <div class="retro__row">
       <div class="retro__image">
@@ -122,9 +128,9 @@
       </div>
     </div>
 
-  </div>
+  </section>
 
-</div>
+</main>
   
   <script src="./src/navigation-toggle.js"></script>
 </body>

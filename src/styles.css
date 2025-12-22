@@ -144,6 +144,11 @@ img {
     gap: 1.5rem;
 }
 
+.nav__list--item a:hover,
+.nav__list--item a:focus {
+    color: var(--Soft-red);
+}
+
 .hero__content {
     display: flex;
     flex-direction: column;
@@ -173,6 +178,12 @@ img {
     cursor: pointer;
 }
 
+.hero__main--btn:hover,
+.hero__main--btn:focus {
+    color: var(--Off-white);
+    background-color: var(--Very-dark--blue);
+}
+
 .hero__main--title,
 .hero__main--text,
 .hero__main--btn {
@@ -196,6 +207,12 @@ img {
 .sidebar__h3 {
     color: var(--Off-white);
     margin-bottom: 0.5rem;
+}
+
+.sidebar__h3:hover,
+.sidebar__h3:focus {
+    cursor: pointer;
+    color: var(--Soft-orange);
 }
 
 .sidebar__text {
@@ -239,6 +256,12 @@ img {
     color: var(--Soft-red);
 }
 
+.article__h3:hover,
+.article__h3:focus {
+    cursor: pointer;
+    color: var(--Soft-red);
+}
+
 .article__text {
     color: var(--Dark-grayish--blue);
 }
@@ -259,32 +282,85 @@ img {
 }
 
 /* Portrait Tablet */
-@media only screen and (min-width: 600px) and (max-width: 768px) {
+@media only screen and (min-width: 600px) and (max-width: 991px) {
     .main__container {
         padding: 2rem 6vw 2rem 6vw;
     }
 }
 
-/* Landscape Tablet */
-@media only screen and (min-width: 769px) {
+@media only screen and (min-width: 992px) {
     .main__container {
         padding: 10vh 10vw 10vh 10vw;
     }
 
-    .hero__main--wrapper {
+    .mobile__menu--btn {
+        display: none;
+    }
+
+    .header__container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        margin-bottom: 3rem;
+        border: none;
+    }
+
+    .nav__container {
         display: flex;
     }
 
-    .hero__btn--wrapper {
+    .nav__list {
+        flex-direction: row;
+        top: auto;
+        gap: 2rem;
+    }
+
+    .nav__list--item a {
+        color: var(--Dark-grayish--blue);
+    }
+
+    .hero__content {
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+
+    .hero__row--one {
         display: flex;
-        justify-content: flex-start;
+        justify-content: space-between;
+
+        gap: 4rem;
+    }
+
+    .hero__main--title {
+        font-size: 3rem;
+    }
+
+    .hero__sidebar {
+        margin: 0;
+    }
+
+    .articles__container {
+        flex-direction: row;
+        margin-top: 3rem;
+
+        width: 100%;
+    }
+
+    .retro__row {
+        width: 100%;
+    }
+
+    .content__retro--article + .content__retro--article {
+        margin-right: 1.5rem;
+    }
+
+    .article__h3 {
+        font-size: 1rem;
     }
 }
 
-/* Desktop */
-@media only screen and (min-width: 992px) {
 
-}
 
 
 
