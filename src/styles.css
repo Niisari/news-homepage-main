@@ -313,7 +313,7 @@ img {
     .nav__list {
         flex-direction: row;
         top: auto;
-        gap: 2rem;
+        gap: 3rem;
     }
 
     .nav__list--item a {
@@ -337,6 +337,7 @@ img {
     }
 
     .hero__sidebar {
+        width: 55vw;
         margin: 0;
     }
 
